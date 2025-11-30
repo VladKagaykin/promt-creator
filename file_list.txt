@@ -1,0 +1,2563 @@
+/home/avcd58/code/site/.git/hooks/applypatch-msg.sample
+/home/avcd58/code/site/.git/hooks/commit-msg.sample
+/home/avcd58/code/site/.git/hooks/fsmonitor-watchman.sample
+/home/avcd58/code/site/.git/hooks/post-update.sample
+/home/avcd58/code/site/.git/hooks/pre-applypatch.sample
+/home/avcd58/code/site/.git/hooks/pre-commit.sample
+/home/avcd58/code/site/.git/hooks/pre-merge-commit.sample
+/home/avcd58/code/site/.git/hooks/pre-push.sample
+/home/avcd58/code/site/.git/hooks/pre-rebase.sample
+/home/avcd58/code/site/.git/hooks/pre-receive.sample
+/home/avcd58/code/site/.git/hooks/prepare-commit-msg.sample
+/home/avcd58/code/site/.git/hooks/push-to-checkout.sample
+/home/avcd58/code/site/.git/hooks/sendemail-validate.sample
+/home/avcd58/code/site/.git/hooks/update.sample
+/home/avcd58/code/site/.git/info/exclude
+/home/avcd58/code/site/.git/refs/heads/main
+/home/avcd58/code/site/.git/refs/remotes/origin/main
+/home/avcd58/code/site/.git/refs/remotes/origin/HEAD
+/home/avcd58/code/site/.git/objects/df/e0770424b2a19faf507a501ebfc23be8f54e7b
+/home/avcd58/code/site/.git/objects/0f/fbf3c097b50e977986f84d25563cdf7ec36cbb
+/home/avcd58/code/site/.git/objects/9a/c6f5a4633de501a6e5a36667a376a5b8ce6d41
+/home/avcd58/code/site/.git/objects/6e/6e4fe934e76435a4b07967c87576018cd36f22
+/home/avcd58/code/site/.git/objects/6c/60576a8c5efa20c0970013a28458fc00133200
+/home/avcd58/code/site/.git/objects/5f/bbdfdbee1d0640bfcc789f34aaff79c365444c
+/home/avcd58/code/site/.git/objects/5f/cd3d8eeb1b2625dcbd5fcacd4969df64c61b76
+/home/avcd58/code/site/.git/objects/97/a608df8be9b8f203c830fa7a00feda364e84e1
+/home/avcd58/code/site/.git/objects/35/6cd19f854ade492f204da128b4e243be4d1e08
+/home/avcd58/code/site/.git/objects/35/64dc6a58725a9b4d842f6840d757b3fd086160
+/home/avcd58/code/site/.git/objects/60/a87baf4efdc20e2f36c5418a0232b0dd4ea3a2
+/home/avcd58/code/site/.git/objects/42/d5d3e7af2de065b5531bb6db9338d889b82e2a
+/home/avcd58/code/site/.git/objects/cd/52d7a328078d10ac603884d68fece49021c162
+/home/avcd58/code/site/.git/objects/86/0e5a5d11e9e325784eb6cce6ed966c43df1fa8
+/home/avcd58/code/site/.git/objects/26/8048a62545e09938d3277086ce68acf26443db
+/home/avcd58/code/site/.git/objects/3e/cc5cad3870bb0ecb0042b8a51a7604492facfc
+/home/avcd58/code/site/.git/objects/41/cc5d6c52cc7ee9f5cd47738f93e9b33424c914
+/home/avcd58/code/site/.git/objects/8b/6eb60ddb15e281585c00c5baf52608d04f0e6c
+/home/avcd58/code/site/.git/objects/44/67a1704e55cbe7438acf668ebf524f511d83a9
+/home/avcd58/code/site/.git/objects/b8/019069fc0dd13e8291451d47a09fb68e236bab
+/home/avcd58/code/site/.git/objects/1c/e72b06d1dd255102a9acc88ec01630ee39f8a1
+/home/avcd58/code/site/.git/objects/b5/756028b53e2eaecf7c2d1aa7f7141a836cb943
+/home/avcd58/code/site/.git/objects/40/86f38a36c0be9e3195a477a253af9815c929a7
+/home/avcd58/code/site/.git/objects/59/196e525ce25dcc449b3dfd89ef2a066d3c8daa
+/home/avcd58/code/site/.git/objects/f5/a86f23d499f3a245019633317f066790a3eeb5
+/home/avcd58/code/site/.git/objects/34/51fc2d19dfba8a2086e60353554f79e241270a
+/home/avcd58/code/site/.git/objects/27/89960251cff6dd2673dd795c228867db59a458
+/home/avcd58/code/site/.git/objects/66/0334bb657ba5d3092057c14f4b108202c2389f
+/home/avcd58/code/site/.git/objects/52/51f68ec39ebebb2e0d09e07f9f8422411967d4
+/home/avcd58/code/site/.git/objects/79/976ff623aaea6e804e2600ba3536664242edc6
+/home/avcd58/code/site/.git/objects/24/88dbcd341a885747dfc858ec22528061b1a020
+/home/avcd58/code/site/.git/objects/24/5deea3872c0f3b9967805f33eb3d1139e30d6d
+/home/avcd58/code/site/.git/objects/24/4f724710c3792d604bf4591295ace03d3f7048
+/home/avcd58/code/site/.git/objects/3d/fd4c37e262bf8817bd1eecd50b3816d3ec18fe
+/home/avcd58/code/site/.git/objects/63/2061fb14f6a19c1c8221f5370e4308060540bb
+/home/avcd58/code/site/.git/objects/7a/4013ac7135c3a3c9fcd9d7a0a282c524b36b2d
+/home/avcd58/code/site/.git/objects/14/411c0fb36d9f107b7504a657bfef6262868ccc
+/home/avcd58/code/site/.git/objects/73/8e63f2cd1496bc05cbb53fcda89bbcef537f7e
+/home/avcd58/code/site/.git/objects/38/af0a29781e6c95e1b272f3328057733b7a0b01
+/home/avcd58/code/site/.git/objects/fd/727ff3bc3e2ecb74f7746286509d3e6b39facc
+/home/avcd58/code/site/.git/objects/87/63fa7fa053d7743b715b0b02c22a94c18845c3
+/home/avcd58/code/site/.git/objects/87/b1fa4c99f75bab9eff5901e8d09f44a708e023
+/home/avcd58/code/site/.git/objects/95/b484a0d4e4d25e6dc0590f2b8ab0ea1d7d339e
+/home/avcd58/code/site/.git/objects/5c/740b4f48a18e73d5e9fc5195641fc4e56d0691
+/home/avcd58/code/site/.git/objects/8d/ede4cbcbd75aa5eca995299dff3d6e393da365
+/home/avcd58/code/site/.git/objects/18/2d5eb676c55d7034b6af616f26c4b2a4003f00
+/home/avcd58/code/site/.git/objects/7e/5a4e4cec4692e873e8c8ae244995623ce5e3ec
+/home/avcd58/code/site/.git/objects/05/d6deacda6816cb6324305d5142886ef21d24ea
+/home/avcd58/code/site/.git/objects/e6/d15af681087ae9471a1781a9c899d0e4cb449a
+/home/avcd58/code/site/.git/objects/f2/162cb949c457b29ed456c8e628666dc6f8625d
+/home/avcd58/code/site/.git/objects/ff/2c5221839ee9eae09e4297995743e5b66bf36c
+/home/avcd58/code/site/.git/objects/d4/a59cf27a5bc40c9569b61530b9d8aaeb161359
+/home/avcd58/code/site/.git/objects/69/d728e670964829e2e4cad8e829db7dfc9f6595
+/home/avcd58/code/site/.git/logs/refs/heads/main
+/home/avcd58/code/site/.git/logs/refs/remotes/origin/HEAD
+/home/avcd58/code/site/.git/logs/refs/remotes/origin/main
+/home/avcd58/code/site/.git/logs/HEAD
+/home/avcd58/code/site/.git/COMMIT_EDITMSG
+/home/avcd58/code/site/.git/description
+/home/avcd58/code/site/.git/FETCH_HEAD
+/home/avcd58/code/site/.git/HEAD
+/home/avcd58/code/site/.git/config
+/home/avcd58/code/site/.git/ORIG_HEAD
+/home/avcd58/code/site/.git/index
+/home/avcd58/code/site/.gitattributes
+/home/avcd58/code/site/admin.php
+
+<?php
+require_once 'config.php';
+
+// Проверяем, является ли пользователь администратором
+if (!isset($_SESSION['user_id']) || $_SESSION['role'] != 'admin') {
+    header('Location: index.php');
+    exit;
+}
+
+// Добавление товара
+if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['add_product'])) {
+    $name = $_POST['name'];
+    $price = $_POST['price'];
+    $quantity = $_POST['quantity'];
+    $description = $_POST['description'];
+    
+    $image_path = '';
+    
+    // Обработка загрузки изображения
+    if (isset($_FILES['image_upload']) && $_FILES['image_upload']['error'] === UPLOAD_ERR_OK) {
+        $image_path = uploadImage($_FILES['image_upload']);
+        if (!$image_path) {
+            $message = "Ошибка при загрузке изображения!";
+        }
+    } elseif (!empty($_POST['image_url'])) {
+        // Обработка URL изображения
+        $image_url = $_POST['image_url'];
+        $image_path = downloadImage($image_url);
+        if (!$image_path) {
+            $message = "Ошибка при загрузке изображения по URL!";
+        }
+    } elseif (!empty($_POST['image_from_img'])) {
+        // Использование изображения из папки img
+        $image_path = 'img/' . $_POST['image_from_img'];
+    }
+
+    if (empty($message)) {
+        $stmt = $pdo->prepare("INSERT INTO products (name, price, quantity, description, image) VALUES (?, ?, ?, ?, ?)");
+        if ($stmt->execute([$name, $price, $quantity, $description, $image_path])) {
+            $message = "Товар добавлен!";
+        } else {
+            $message = "Ошибка при добавлении товара!";
+        }
+    }
+}
+
+// Редактирование товара
+if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['edit_product'])) {
+    $id = $_POST['id'];
+    $name = $_POST['name'];
+    $price = $_POST['price'];
+    $quantity = $_POST['quantity'];
+    $description = $_POST['description'];
+    
+    // Получаем текущее изображение
+    $stmt = $pdo->prepare("SELECT image FROM products WHERE id = ?");
+    $stmt->execute([$id]);
+    $current_image = $stmt->fetchColumn();
+    
+    $image_path = $current_image;
+    
+    // Обработка загрузки нового изображения
+    if (isset($_FILES['image_upload']) && $_FILES['image_upload']['error'] === UPLOAD_ERR_OK) {
+        $new_image_path = uploadImage($_FILES['image_upload']);
+        if ($new_image_path) {
+            // Удаляем старое изображение если оно существует и это локальный файл
+            if ($current_image && file_exists($current_image) && strpos($current_image, 'uploads/') === 0) {
+                unlink($current_image);
+            }
+            $image_path = $new_image_path;
+        } else {
+            $message = "Ошибка при загрузке изображения!";
+        }
+    } elseif (!empty($_POST['image_url'])) {
+        // Обработка URL изображения
+        $image_url = $_POST['image_url'];
+        $new_image_path = downloadImage($image_url);
+        if ($new_image_path) {
+            // Удаляем старое изображение если оно существует и это локальный файл
+            if ($current_image && file_exists($current_image) && strpos($current_image, 'uploads/') === 0) {
+                unlink($current_image);
+            }
+            $image_path = $new_image_path;
+        } else {
+            $message = "Ошибка при загрузке изображения по URL!";
+        }
+    } elseif (!empty($_POST['image_from_img'])) {
+        // Использование изображения из папки img
+        $image_path = 'img/' . $_POST['image_from_img'];
+        
+        // Удаляем старое изображение если оно существует и это локальный файл
+        if ($current_image && file_exists($current_image) && strpos($current_image, 'uploads/') === 0) {
+            unlink($current_image);
+        }
+    } elseif (isset($_POST['remove_image'])) {
+        // Удаление изображения
+        if ($current_image && file_exists($current_image) && strpos($current_image, 'uploads/') === 0) {
+            unlink($current_image);
+        }
+        $image_path = '';
+    }
+
+    if (empty($message)) {
+        $stmt = $pdo->prepare("UPDATE products SET name = ?, price = ?, quantity = ?, description = ?, image = ? WHERE id = ?");
+        if ($stmt->execute([$name, $price, $quantity, $description, $image_path, $id])) {
+            $message = "Товар обновлен!";
+        } else {
+            $message = "Ошибка при обновлении товара!";
+        }
+    }
+}
+
+// Удаление товара
+if (isset($_GET['delete_id'])) {
+    $delete_id = $_GET['delete_id'];
+    
+    // Получаем изображение товара для удаления
+    $stmt = $pdo->prepare("SELECT image FROM products WHERE id = ?");
+    $stmt->execute([$delete_id]);
+    $image_to_delete = $stmt->fetchColumn();
+    
+    // Удаляем изображение если оно существует и это локальный файл
+    if ($image_to_delete && file_exists($image_to_delete) && strpos($image_to_delete, 'uploads/') === 0) {
+        unlink($image_to_delete);
+    }
+    
+    $stmt = $pdo->prepare("DELETE FROM products WHERE id = ?");
+    $stmt->execute([$delete_id]);
+    $message = "Товар удален!";
+}
+
+// Бан/разбан пользователя
+if (isset($_GET['ban_user'])) {
+    $user_id = $_GET['ban_user'];
+    $stmt = $pdo->prepare("UPDATE users SET banned = NOT banned WHERE id = ?");
+    $stmt->execute([$user_id]);
+    $message = "Статус пользователя изменен!";
+}
+
+// Получаем список товаров
+$stmt = $pdo->query("SELECT * FROM products ORDER BY id DESC");
+$products = $stmt->fetchAll();
+
+// Получаем список пользователей
+$stmt = $pdo->query("SELECT * FROM users ORDER BY id DESC");
+$users = $stmt->fetchAll();
+
+// Получаем список изображений из папки img
+$img_files = [];
+if (is_dir('img')) {
+    $files = scandir('img');
+    foreach ($files as $file) {
+        if ($file !== '.' && $file !== '..' && !is_dir('img/' . $file)) {
+            $img_files[] = $file;
+        }
+    }
+}
+?>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Панель администратора</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.product-image {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+.edit-form {
+    background: #1e293b;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #334155;
+}
+.empty-products {
+    text-align: center;
+    padding: 40px;
+    background: #1e293b;
+    border-radius: 8px;
+    margin: 20px 0;
+    color: #cbd5e1;
+}
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: #1e293b;
+}
+.users-table th, .users-table td {
+    border: 1px solid #334155;
+    padding: 8px;
+    text-align: left;
+    color: #e2e8f0;
+}
+.users-table th {
+    background-color: #334155;
+    color: #93c5fd;
+}
+.banned {
+    color: #ef4444;
+    font-weight: bold;
+}
+.image-upload-section {
+    margin: 15px 0;
+    padding: 15px;
+    background: #334155;
+    border-radius: 5px;
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container">
+<nav>
+<h1>Админка</h1>
+<div class="nav-links">
+<a href="index.php">На сайт</a>
+<a href="logout.php">Выйти</a>
+</div>
+</nav>
+</div>
+</header>
+
+<div class="container">
+<?php if (isset($message)): ?>
+<p style="color: <?= strpos($message, 'Ошибка') !== false ? '#ef4444' : '#10b981' ?>; padding: 10px; background: <?= strpos($message, 'Ошибка') !== false ? '#7f1d1d' : '#065f46' ?>; border-radius: 5px; color: <?= strpos($message, 'Ошибка') !== false ? '#fca5a5' : '#6ee7b7' ?>;"><?= $message ?></p>
+<?php endif; ?>
+
+<h2>Добавить товар</h2>
+<form method="post" enctype="multipart/form-data">
+<input type="text" name="name" placeholder="Название товара" required style="background: #334155; color: #f1f5f9; border: 1px solid #475569;">
+<input type="number" step="0.01" name="price" placeholder="Цена" required style="background: #334155; color: #f1f5f9; border: 1px solid #475569;">
+<input type="number" name="quantity" placeholder="Количество" required style="background: #334155; color: #f1f5f9; border: 1px solid #475569;">
+<textarea name="description" placeholder="Описание" style="width:100%; height:100px; background: #334155; color: #f1f5f9; border: 1px solid #475569;"></textarea>
+
+<div class="image-upload-section">
+    <h4 style="color: #cbd5e1;">Выбор изображения</h4>
+    
+    <div style="margin-bottom: 15px;">
+        <label style="color: #cbd5e1;">Загрузить новое изображение:</label>
+        <input type="file" name="image_upload" accept="image/*" style="margin-bottom: 10px;">
+    </div>
+    
+    <div style="margin-bottom: 15px;">
+        <label style="color: #cbd5e1;">Или укажите URL изображения:</label>
+        <input type="text" name="image_url" placeholder="URL изображения" style="background: #334155; color: #f1f5f9; border: 1px solid #475569; width: 100%;">
+    </div>
+    
+    <?php if (!empty($img_files)): ?>
+    <div style="margin-bottom: 15px;">
+        <label style="color: #cbd5e1;">Или выберите из папки img:</label>
+        <select name="image_from_img" style="background: #334155; color: #f1f5f9; border: 1px solid #475569; width: 100%; padding: 8px;">
+            <option value="">-- Выберите изображение --</option>
+            <?php foreach ($img_files as $file): ?>
+                <option value="<?= $file ?>"><?= $file ?></option>
+            <?php endforeach; ?>
+        </select>
+    </div>
+    <?php endif; ?>
+</div>
+
+<button type="submit" name="add_product" class="btn">Добавить товар</button>
+</form>
+
+<h2>Управление товарами</h2>
+
+<?php if (empty($products)): ?>
+<div class="empty-products">
+<h3>Товаров пока нет</h3>
+<p>Добавьте первый товар используя форму выше</p>
+</div>
+<?php else: ?>
+<?php foreach ($products as $product): ?>
+<div class="edit-form">
+<form method="post" enctype="multipart/form-data">
+<input type="hidden" name="id" value="<?= $product['id'] ?>">
+
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 15px;">
+<div>
+<label style="color: #cbd5e1;">Название:</label>
+<input type="text" name="name" value="<?= htmlspecialchars($product['name']) ?>" required style="background: #334155; color: #f1f5f9; border: 1px solid #475569;">
+</div>
+<div>
+<label style="color: #cbd5e1;">Цена:</label>
+<input type="number" step="0.01" name="price" value="<?= $product['price'] ?>" required style="background: #334155; color: #f1f5f9; border: 1px solid #475569;">
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 15px;">
+<div>
+<label style="color: #cbd5e1;">Количество:</label>
+<input type="number" name="quantity" value="<?= $product['quantity'] ?>" required style="background: #334155; color: #f1f5f9; border: 1px solid #475569;">
+</div>
+<div>
+<label style="color: #cbd5e1;">URL изображения:</label>
+<input type="text" name="image_url" placeholder="URL изображения" style="background: #334155; color: #f1f5f9; border: 1px solid #475569;">
+</div>
+</div>
+
+<div style="margin-bottom: 15px;">
+<label style="color: #cbd5e1;">Описание:</label>
+<textarea name="description" style="width:100%; height:80px; background: #334155; color: #f1f5f9; border: 1px solid #475569;"><?= htmlspecialchars($product['description']) ?></textarea>
+</div>
+
+<div class="image-upload-section">
+    <h4 style="color: #cbd5e1;">Изображение товара</h4>
+    
+    <?php if (!empty($product['image'])): ?>
+    <div style="margin-bottom: 15px;">
+        <label style="color: #cbd5e1;">Текущее изображение:</label><br>
+        <img src="<?= $product['image'] ?>" alt="<?= htmlspecialchars($product['name']) ?>" class="product-image" data-original-src="<?= $product['image'] ?>">
+        <div style="margin-top: 10px;">
+            <label style="color: #94a3b8;">
+                <input type="checkbox" name="remove_image" value="1"> Удалить изображение
+            </label>
+        </div>
+    </div>
+    <?php endif; ?>
+    
+    <div style="margin-bottom: 15px;">
+        <label style="color: #cbd5e1;">Загрузить новое изображение:</label>
+        <input type="file" name="image_upload" accept="image/*" style="margin-bottom: 10px;">
+    </div>
+    
+    <?php if (!empty($img_files)): ?>
+    <div style="margin-bottom: 15px;">
+        <label style="color: #cbd5e1;">Или выберите из папки img:</label>
+        <select name="image_from_img" style="background: #334155; color: #f1f5f9; border: 1px solid #475569; width: 100%; padding: 8px;">
+            <option value="">-- Выберите изображение --</option>
+            <?php foreach ($img_files as $file): ?>
+                <option value="<?= $file ?>"><?= $file ?></option>
+            <?php endforeach; ?>
+        </select>
+    </div>
+    <?php endif; ?>
+</div>
+
+<div style="display: flex; gap: 10px;">
+<button type="submit" name="edit_product" class="btn" style="background: #059669;">Сохранить изменения</button>
+<a href="?delete_id=<?= $product['id'] ?>" class="btn" style="background: #dc3545;" onclick="return confirm('Удалить этот товар?')">Удалить товар</a>
+</div>
+</form>
+</div>
+<?php endforeach; ?>
+<?php endif; ?>
+
+<h2>Управление пользователями</h2>
+<table class="users-table">
+<tr>
+<th>ID</th>
+<th>Имя пользователя</th>
+<th>Роль</th>
+<th>Статус</th>
+<th>Действия</th>
+</tr>
+<?php foreach ($users as $user): ?>
+<tr>
+<td><?= $user['id'] ?></td>
+<td><?= htmlspecialchars($user['username']) ?></td>
+<td><?= $user['role'] ?></td>
+<td>
+<?php if ($user['banned']): ?>
+<span class="banned">Забанен</span>
+<?php else: ?>
+Активен
+<?php endif; ?>
+</td>
+<td>
+<a href="?ban_user=<?= $user['id'] ?>" class="btn" style="background: <?= $user['banned'] ? '#059669' : '#dc3545' ?>;">
+<?= $user['banned'] ? 'Разбанить' : 'Забанить' ?>
+</a>
+</td>
+</tr>
+<?php endforeach; ?>
+</table>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Автоматическое переключение на WebP если браузер поддерживает
+        const images = document.querySelectorAll('img[data-original-src]');
+        images.forEach(img => {
+            const src = img.getAttribute('data-original-src');
+            if (src && !src.endsWith('.webp') && !src.startsWith('http')) {
+                const webpSrc = src.replace(/\.[^/.]+$/, "") + '.webp';
+                
+                // Проверяем поддержку WebP
+                const testWebP = function(callback) {
+                    const webP = new Image();
+                    webP.onload = webP.onerror = function () {
+                        callback(webP.height === 2);
+                    };
+                    webP.src = 'data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACyAgCdASoCAAIALmk0mk0iIiIiIgBoSygABc6WWgAA/veff/0PP8bA//LwYAAA';
+                };
+                
+                testWebP(function(support) {
+                    if (support) {
+                        // Проверяем существует ли WebP файл
+                        fetch(webpSrc, { method: 'HEAD' })
+                            .then(response => {
+                                if (response.ok) {
+                                    img.src = webpSrc;
+                                }
+                            })
+                            .catch(() => {});
+                    }
+                });
+            }
+        });
+    });
+</script>
+</body>
+</html>
+
+/home/avcd58/code/site/cart.php
+
+<?php
+require_once 'config.php';
+
+if (!isset($_SESSION['user_id'])) {
+    header('Location: login.php');
+    exit;
+}
+
+// Обработка изменения количества через AJAX
+if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['ajax_update'])) {
+    $product_id = (int)$_POST['product_id'];
+    $new_quantity = (int)$_POST['quantity'];
+    $old_quantity = $_SESSION['cart'][$product_id]['quantity'] ?? 0;
+
+    // Проверяем доступное количество
+    $stmt = $pdo->prepare("SELECT quantity FROM products WHERE id = ?");
+    $stmt->execute([$product_id]);
+    $product = $stmt->fetch();
+
+    $available_quantity = $product ? $product['quantity'] : 0;
+    $max_quantity = $available_quantity + $old_quantity;
+
+    if ($new_quantity <= $max_quantity) {
+        // Обновляем количество в базе продуктов (только для товаров в наличии)
+        $quantity_diff = $new_quantity - $old_quantity;
+        if ($quantity_diff != 0 && $available_quantity > 0) {
+            $actual_diff = min($quantity_diff, $available_quantity);
+            $stmt = $pdo->prepare("UPDATE products SET quantity = quantity - ? WHERE id = ?");
+            $stmt->execute([$actual_diff, $product_id]);
+        }
+
+        // Обновляем корзину в сессии
+        if ($new_quantity <= 0) {
+            unset($_SESSION['cart'][$product_id]);
+            $stmt = $pdo->prepare("DELETE FROM cart WHERE user_id = ? AND product_id = ?");
+            $stmt->execute([$_SESSION['user_id'], $product_id]);
+        } else {
+            $_SESSION['cart'][$product_id]['quantity'] = $new_quantity;
+            $stmt = $pdo->prepare("UPDATE cart SET quantity = ? WHERE user_id = ? AND product_id = ?");
+            $stmt->execute([$new_quantity, $_SESSION['user_id'], $product_id]);
+        }
+
+        // Пересчитываем общую сумму
+        $total = 0;
+        $available_total = 0;
+        foreach ($_SESSION['cart'] as $id => $item) {
+            $stmt = $pdo->prepare("SELECT price, quantity FROM products WHERE id = ?");
+            $stmt->execute([$id]);
+            $product = $stmt->fetch();
+            if ($product) {
+                $item_total = $product['price'] * $item['quantity'];
+                $total += $item_total;
+                if ($product['quantity'] > 0) {
+                    $available_total += $item_total;
+                }
+            }
+        }
+
+        header('Content-Type: application/json');
+        echo json_encode([
+            'success' => true,
+            'total' => $total,
+            'available_total' => $available_total
+        ]);
+        exit;
+    } else {
+        header('Content-Type: application/json');
+        echo json_encode(['success' => false, 'error' => 'Недостаточно товара в наличии']);
+        exit;
+    }
+}
+
+$cart_items = $_SESSION['cart'] ?? [];
+$total = 0;
+$available_total = 0;
+
+// Подгружаем актуальные данные о товарах
+foreach ($cart_items as $product_id => $item) {
+    $stmt = $pdo->prepare("SELECT * FROM products WHERE id = ?");
+    $stmt->execute([$product_id]);
+    $product = $stmt->fetch();
+
+    if ($product) {
+        $cart_items[$product_id]['current_price'] = $product['price'];
+        $cart_items[$product_id]['current_quantity'] = $product['quantity'];
+        $cart_items[$product_id]['is_available'] = $product['quantity'] > 0;
+        $cart_items[$product_id]['max_quantity'] = $product['quantity'] + $item['quantity'];
+
+        $item_total = $product['price'] * $item['quantity'];
+        $total += $item_total;
+        if ($product['quantity'] > 0) {
+            $available_total += $item_total;
+        }
+    }
+}
+
+// Проверяем, есть ли вообще товары в корзине
+$has_any_items = !empty($cart_items);
+?>
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина - TechStore</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .cart-container {
+            background: linear-gradient(145deg, #1e293b, #334155);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+            border: 1px solid #475569;
+        }
+
+        .cart-item {
+            display: flex;
+            align-items: center;
+            padding: 20px 0;
+            border-bottom: 1px solid #475569;
+            transition: all 0.3s ease;
+        }
+
+        .cart-item:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            padding: 20px;
+            margin: 0 -10px;
+        }
+
+        .cart-item.unavailable {
+            opacity: 0.7;
+            background: rgba(239, 68, 68, 0.1);
+        }
+
+        .cart-item-image {
+            width: 90px;
+            height: 90px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-right: 20px;
+            border: 2px solid #475569;
+        }
+
+        .cart-item-info {
+            flex-grow: 1;
+        }
+
+        .cart-item-name {
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #f8fafc;
+            font-size: 1.1em;
+        }
+
+        .cart-item-price {
+            color: #60a5fa;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .cart-item-status {
+            padding: 4px 8px;
+            border-radius: 12px;
+            font-size: 0.8em;
+            font-weight: 600;
+            margin-left: 10px;
+        }
+
+        .status-available {
+            background: #065f46;
+            color: #6ee7b7;
+        }
+
+        .status-unavailable {
+            background: #7f1d1d;
+            color: #fca5a5;
+        }
+
+        .cart-quantity {
+            width: 80px;
+            padding: 10px;
+            text-align: center;
+            border: 1px solid #475569;
+            border-radius: 6px;
+            background: #0f172a;
+            color: #f1f5f9;
+            font-weight: 600;
+            margin: 0 15px;
+        }
+
+        .cart-quantity:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .cart-total {
+            text-align: right;
+            font-size: 1.4em;
+            font-weight: bold;
+            margin: 25px 0;
+            padding-top: 25px;
+            border-top: 2px solid #475569;
+            color: #f8fafc;
+        }
+
+        .available-total {
+            color: #60a5fa;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+
+        .unavailable-notice {
+            background: #7f1d1d;
+            color: #fca5a5;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            border: 1px solid #ef4444;
+            text-align: center;
+        }
+
+        .remove-btn {
+            background: #dc2626;
+            color: white;
+            border: none;
+            padding: 10px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-left: 15px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .remove-btn:hover {
+            background: #b91c1c;
+            transform: translateY(-2px);
+        }
+
+        .checkout-section {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 25px;
+            border-top: 2px solid #475569;
+        }
+
+        .checkout-btn {
+            background: linear-gradient(135deg, #059669, #10b981);
+            color: white;
+            padding: 18px 40px;
+            font-size: 1.2em;
+            font-weight: bold;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .checkout-btn:hover {
+            background: linear-gradient(135deg, #047857, #059669);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(16, 185, 129, 0.3);
+        }
+
+        .checkout-btn:disabled {
+            background: #475569;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+
+        .empty-cart-notice {
+            background: #7f1d1d;
+            color: #fca5a5;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            border: 1px solid #ef4444;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <h1 style="color: #60a5fa; font-size: 1.8em; font-weight: bold;">TechStore</h1>
+                <div class="nav-links">
+                    <a href="index.php">Назад к товарам</a>
+                    <a href="wishlist.php">
+                        Отложенные
+                        <?php if (!empty($_SESSION['wishlist'])): ?>
+                            <span class="cart-count"><?= count($_SESSION['wishlist']) ?></span>
+                        <?php endif; ?>
+                    </a>
+                    <a href="logout.php" class="btn-warning">Выйти</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="cart-container">
+            <?php if (empty($cart_items)): ?>
+                <div class="empty-state">
+                    <h3>Корзина пуста</h3>
+                    <p>Добавьте товары из каталога</p>
+                    <a href="index.php" class="btn" style="margin-top: 20px;">Перейти к покупкам</a>
+                </div>
+            <?php else: ?>
+                <h2 style="color: #f8fafc; margin-bottom: 25px; text-align: center; font-size: 1.8em;">Ваша корзина</h2>
+
+                <div id="cart-items">
+                    <?php foreach ($cart_items as $product_id => $item): ?>
+                        <?php
+                        $item_price = $item['current_price'] ?? $item['price'];
+                        $item_total = $item_price * $item['quantity'];
+                        $max_quantity = $item['max_quantity'] ?? $item['quantity'];
+                        $is_available = $item['is_available'] ?? true;
+                        ?>
+                        <div class="cart-item <?= !$is_available ? 'unavailable' : '' ?>" id="cart-item-<?= $product_id ?>">
+                            <?php if (!empty($item['image'])): ?>
+                                <img src="<?= $item['image'] ?>" alt="<?= htmlspecialchars($item['name']) ?>" class="cart-item-image" data-original-src="<?= $item['image'] ?>">
+                            <?php else: ?>
+                                <div class="cart-item-image" style="background: #0f172a; display: flex; align-items: center; justify-content: center; color: #64748b; font-size: 12px; border: 2px dashed #475569;">
+                                    Нет фото
+                                </div>
+                            <?php endif; ?>
+
+                            <div class="cart-item-info">
+                                <div class="cart-item-name">
+                                    <?= htmlspecialchars($item['name']) ?>
+                                    <span class="cart-item-status <?= $is_available ? 'status-available' : 'status-unavailable' ?>">
+                                        <?= $is_available ? 'В наличии' : 'Нет в наличии' ?>
+                                    </span>
+                                </div>
+                                <div class="cart-item-price">
+                                    <?= number_format($item_price, 0, ',', ' ') ?> руб.
+                                </div>
+                                <div class="error-message" id="error-<?= $product_id ?>" style="margin-top: 5px;"></div>
+                            </div>
+
+                            <input type="number"
+                                   class="cart-quantity"
+                                   value="<?= $item['quantity'] ?>"
+                                   min="1"
+                                   max="<?= $max_quantity ?>"
+                                   data-product-id="<?= $product_id ?>"
+                                   data-price="<?= $item_price ?>"
+                                   data-available="<?= $is_available ? 'true' : 'false' ?>"
+                                   <?= !$is_available ? 'disabled' : '' ?>>
+
+                            <div class="item-total" id="item-total-<?= $product_id ?>" style="font-weight: bold; margin-left: 15px; min-width: 120px; text-align: right; color: <?= $is_available ? '#60a5fa' : '#94a3b8' ?>;">
+                                <?= number_format($item_total, 0, ',', ' ') ?> руб.
+                            </div>
+
+                            <a href="remove_from_cart.php?product_id=<?= $product_id ?>" class="remove-btn">Удалить</a>
+                        </div>
+                    <?php endforeach; ?>
+                </div>
+
+                <div class="cart-total">
+                    <?php if ($available_total < $total): ?>
+                        <div class="available-total">
+                            К оплате: <?= number_format($available_total, 0, ',', ' ') ?> руб.
+                        </div>
+                        <div style="color: #94a3b8; font-size: 0.9em;">
+                            Всего в корзине: <?= number_format($total, 0, ',', ' ') ?> руб.
+                        </div>
+                    <?php else: ?>
+                        Итого: <?= number_format($total, 0, ',', ' ') ?> руб.
+                    <?php endif; ?>
+                </div>
+
+                <?php if ($available_total < $total): ?>
+                    <div class="unavailable-notice">
+                        Некоторые товары в корзине временно отсутствуют и не будут включены в заказ
+                    </div>
+                <?php endif; ?>
+
+                <div class="checkout-section">
+                    <?php if ($available_total > 0): ?>
+                        <a href="order.php" class="checkout-btn">
+                            Оформить заказ (<?= number_format($available_total, 0, ',', ' ') ?> руб.)
+                        </a>
+                    <?php else: ?>
+                        <div class="empty-cart-notice">
+                            В корзине нет товаров для заказа. Добавьте товары в корзину.
+                        </div>
+                    <?php endif; ?>
+                    <div style="margin-top: 15px;">
+                        <a href="index.php" class="btn">Продолжить покупки</a>
+                    </div>
+                </div>
+            <?php endif; ?>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const quantityInputs = document.querySelectorAll('.cart-quantity:not(:disabled)');
+
+            quantityInputs.forEach(input => {
+                input.defaultValue = input.value;
+
+                input.addEventListener('change', function() {
+                    const productId = this.getAttribute('data-product-id');
+                    const price = parseFloat(this.getAttribute('data-price'));
+                    const quantity = parseInt(this.value);
+                    const maxQuantity = parseInt(this.getAttribute('max'));
+
+                    if (quantity < 1) {
+                        this.value = 1;
+                        return;
+                    }
+
+                    if (quantity > maxQuantity) {
+                        this.value = maxQuantity;
+                        document.getElementById('error-' + productId).textContent = 'Максимум: ' + maxQuantity + ' шт.';
+                        return;
+                    }
+
+                    const cartItem = document.getElementById('cart-item-' + productId);
+                    cartItem.classList.add('loading');
+
+                    const formData = new FormData();
+                    formData.append('ajax_update', 'true');
+                    formData.append('product_id', productId);
+                    formData.append('quantity', quantity);
+
+                    fetch('cart.php', {
+                        method: 'POST',
+                        body: formData
+                    })
+                    .then(response => response.json())
+                    .then(data => {
+                        if (data.success) {
+                            const itemTotalElement = document.getElementById('item-total-' + productId);
+                            const newItemTotal = price * quantity;
+                            itemTotalElement.textContent = newItemTotal.toLocaleString('ru-RU') + ' руб.';
+
+                            const cartTotalElement = document.querySelector('.cart-total');
+                            if (data.available_total < data.total) {
+                                cartTotalElement.innerHTML = `
+                                    <div class="available-total">
+                                        К оплате: ${data.available_total.toLocaleString('ru-RU')} руб.
+                                    </div>
+                                    <div style="color: #94a3b8; font-size: 0.9em;">
+                                        Всего в корзине: ${data.total.toLocaleString('ru-RU')} руб.
+                                    </div>
+                                `;
+                            } else {
+                                cartTotalElement.textContent = `Итого: ${data.total.toLocaleString('ru-RU')} руб.`;
+                            }
+
+                            // Обновляем кнопку оформления заказа
+                            const checkoutBtn = document.querySelector('.checkout-btn');
+                            if (data.available_total > 0) {
+                                if (checkoutBtn) {
+                                    checkoutBtn.innerHTML = `Оформить заказ (${data.available_total.toLocaleString('ru-RU')} руб.)`;
+                                } else {
+                                    // Создаем кнопку если ее не было
+                                    const checkoutSection = document.querySelector('.checkout-section');
+                                    const emptyNotice = document.querySelector('.empty-cart-notice');
+                                    if (emptyNotice) {
+                                        emptyNotice.remove();
+                                    }
+                                    checkoutSection.innerHTML = `
+                                        <a href="order.php" class="checkout-btn">
+                                            Оформить заказ (${data.available_total.toLocaleString('ru-RU')} руб.)
+                                        </a>
+                                        <div style="margin-top: 15px;">
+                                            <a href="index.php" class="btn">Продолжить покупки</a>
+                                        </div>
+                                    `;
+                                }
+                            } else {
+                                // Убираем кнопку если нет товаров для заказа
+                                const checkoutSection = document.querySelector('.checkout-section');
+                                checkoutSection.innerHTML = `
+                                    <div class="empty-cart-notice">
+                                        В корзине нет товаров для заказа. Добавьте товары в корзину.
+                                    </div>
+                                    <div style="margin-top: 15px;">
+                                        <a href="index.php" class="btn">Продолжить покупки</a>
+                                    </div>
+                                `;
+                            }
+
+                            input.defaultValue = quantity;
+                            document.getElementById('error-' + productId).textContent = '';
+                        } else {
+                            document.getElementById('error-' + productId).textContent = data.error;
+                            this.value = input.defaultValue;
+                        }
+                    })
+                    .catch(error => {
+                        console.error('Error:', error);
+                        document.getElementById('error-' + productId).textContent = 'Ошибка обновления';
+                        this.value = input.defaultValue;
+                    })
+                    .finally(() => {
+                        cartItem.classList.remove('loading');
+                    });
+                });
+
+                input.addEventListener('keypress', function(e) {
+                    if (e.key === 'Enter') {
+                        this.blur();
+                    }
+                });
+            });
+
+            // Автоматическое переключение на WebP если браузер поддерживает
+            const images = document.querySelectorAll('img[data-original-src]');
+            images.forEach(img => {
+                const src = img.getAttribute('data-original-src');
+                if (src && !src.endsWith('.webp') && !src.startsWith('http')) {
+                    const webpSrc = src.replace(/\.[^/.]+$/, "") + '.webp';
+                    
+                    // Проверяем поддержку WebP
+                    const testWebP = function(callback) {
+                        const webP = new Image();
+                        webP.onload = webP.onerror = function () {
+                            callback(webP.height === 2);
+                        };
+                        webP.src = 'data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACyAgCdASoCAAIALmk0mk0iIiIiIgBoSygABc6WWgAA/veff/0PP8bA//LwYAAA';
+                    };
+                    
+                    testWebP(function(support) {
+                        if (support) {
+                            // Проверяем существует ли WebP файл
+                            fetch(webpSrc, { method: 'HEAD' })
+                                .then(response => {
+                                    if (response.ok) {
+                                        img.src = webpSrc;
+                                    }
+                                })
+                                .catch(() => {});
+                        }
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
+/home/avcd58/code/site/config.php
+
+<?php
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
+
+session_start();
+
+$db_file = __DIR__ . '/magazin.sqlite';
+
+// Функция для загрузки изображения
+function uploadImage($file, $upload_dir = 'uploads/') {
+    if (!file_exists($upload_dir)) {
+        mkdir($upload_dir, 0755, true);
+    }
+    
+    // Проверяем ошибки загрузки
+    if ($file['error'] !== UPLOAD_ERR_OK) {
+        return false;
+    }
+    
+    // Проверяем тип файла
+    $allowed_types = ['image/jpeg', 'image/jpg', 'image/png', 'image/gif', 'image/webp'];
+    $file_type = mime_content_type($file['tmp_name']);
+    
+    if (!in_array($file_type, $allowed_types)) {
+        return false;
+    }
+    
+    // Генерируем уникальное имя файла
+    $file_extension = pathinfo($file['name'], PATHINFO_EXTENSION);
+    $file_name = uniqid() . '_' . time() . '.' . $file_extension;
+    $file_path = $upload_dir . $file_name;
+    
+    // Перемещаем загруженный файл
+    if (move_uploaded_file($file['tmp_name'], $file_path)) {
+        return $file_path;
+    }
+    
+    return false;
+}
+
+// Функция для загрузки изображения по URL
+function downloadImage($url, $upload_dir = 'uploads/') {
+    if (!file_exists($upload_dir)) {
+        mkdir($upload_dir, 0755, true);
+    }
+    
+    // Получаем содержимое изображения
+    $image_data = @file_get_contents($url);
+    if (!$image_data) {
+        return false;
+    }
+    
+    // Определяем расширение файла из URL
+    $parsed_url = parse_url($url);
+    $path = $parsed_url['path'] ?? '';
+    $extension = pathinfo($path, PATHINFO_EXTENSION);
+    
+    if (empty($extension)) {
+        $extension = 'jpg';
+    }
+    
+    // Сохраняем файл
+    $file_path = $upload_dir . uniqid() . '.' . $extension;
+    file_put_contents($file_path, $image_data);
+    
+    return $file_path;
+}
+
+try {
+    $pdo = new PDO("sqlite:$db_file");
+    $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+
+    // Создаем таблицы
+    $pdo->exec("CREATE TABLE IF NOT EXISTS users (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        username TEXT UNIQUE NOT NULL,
+        password TEXT NOT NULL,
+        role TEXT DEFAULT 'user',
+        banned BOOLEAN DEFAULT 0,
+        created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+    )");
+
+    $pdo->exec("CREATE TABLE IF NOT EXISTS products (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        name TEXT NOT NULL,
+        price REAL NOT NULL,
+        quantity INTEGER DEFAULT 0,
+        description TEXT,
+        image TEXT,
+        created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+    )");
+
+    $pdo->exec("CREATE TABLE IF NOT EXISTS cart (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        user_id INTEGER NOT NULL,
+        product_id INTEGER NOT NULL,
+        quantity INTEGER NOT NULL,
+        created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+        FOREIGN KEY (user_id) REFERENCES users(id),
+        FOREIGN KEY (product_id) REFERENCES products(id),
+        UNIQUE(user_id, product_id)
+    )");
+
+    $pdo->exec("CREATE TABLE IF NOT EXISTS wishlist (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        user_id INTEGER NOT NULL,
+        product_id INTEGER NOT NULL,
+        created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+        FOREIGN KEY (user_id) REFERENCES users(id),
+        FOREIGN KEY (product_id) REFERENCES products(id),
+        UNIQUE(user_id, product_id)
+    )");
+
+    // Безопасное добавление администратора
+    $stmt = $pdo->prepare("SELECT COUNT(*) FROM users WHERE username = 'admin'");
+    $adminExists = $stmt->fetchColumn() > 0;
+
+    if (!$adminExists) {
+        try {
+            $stmt = $pdo->prepare("INSERT INTO users (username, password, role) VALUES (?, ?, ?)");
+            $stmt->execute(['admin', 'admin123', 'admin']);
+        } catch (PDOException $e) {
+            // Игнорируем ошибку, если администратор уже существует
+        }
+    }
+
+    // Восстанавливаем корзину из базы данных при входе пользователя
+    if (isset($_SESSION['user_id'])) {
+        // Корзина
+        if (empty($_SESSION['cart'])) {
+            $stmt = $pdo->prepare("
+                SELECT c.product_id, c.quantity, p.name, p.price, p.image
+                FROM cart c
+                JOIN products p ON c.product_id = p.id
+                WHERE c.user_id = ?
+            ");
+            $stmt->execute([$_SESSION['user_id']]);
+            $cart_items = $stmt->fetchAll();
+
+            foreach ($cart_items as $item) {
+                $_SESSION['cart'][$item['product_id']] = [
+                    'id' => $item['product_id'],
+                    'name' => $item['name'],
+                    'price' => $item['price'],
+                    'image' => $item['image'],
+                    'quantity' => $item['quantity']
+                ];
+            }
+        }
+
+        // Отложенные товары
+        if (empty($_SESSION['wishlist'])) {
+            $stmt = $pdo->prepare("
+                SELECT w.product_id, p.name, p.price, p.image, p.quantity as stock
+                FROM wishlist w
+                JOIN products p ON w.product_id = p.id
+                WHERE w.user_id = ?
+            ");
+            $stmt->execute([$_SESSION['user_id']]);
+            $wishlist_items = $stmt->fetchAll();
+
+            foreach ($wishlist_items as $item) {
+                $_SESSION['wishlist'][$item['product_id']] = [
+                    'id' => $item['product_id'],
+                    'name' => $item['name'],
+                    'price' => $item['price'],
+                    'image' => $item['image'],
+                    'stock' => $item['stock']
+                ];
+            }
+        }
+    }
+
+} catch (PDOException $e) {
+    die("Ошибка подключения к базе данных: " . $e->getMessage());
+}
+
+// Инициализируем корзину и отложенные в сессии, если их нет
+if (!isset($_SESSION['cart'])) {
+    $_SESSION['cart'] = [];
+}
+if (!isset($_SESSION['wishlist'])) {
+    $_SESSION['wishlist'] = [];
+}
+?>
+
+/home/avcd58/code/site/database.sql
+/home/avcd58/code/site/database.sqlite
+/home/avcd58/code/site/index.php
+
+<?php
+require_once 'config.php';
+
+// Проверяем, не забанен ли пользователь
+if (isset($_SESSION['user_id'])) {
+    $stmt = $pdo->prepare("SELECT banned FROM users WHERE id = ?");
+    $stmt->execute([$_SESSION['user_id']]);
+    $user = $stmt->fetch();
+
+    if ($user && $user['banned']) {
+        session_destroy();
+        header('Location: login.php?banned=1');
+        exit;
+    }
+}
+
+// Получаем ВСЕ товары (включая те, которых нет в наличии)
+$stmt = $pdo->query("SELECT * FROM products ORDER BY quantity DESC, id DESC");
+$products = $stmt->fetchAll();
+
+// Обработка добавления в корзину
+if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['product_id']) && !isset($_POST['add_to_wishlist'])) {
+    if (!isset($_SESSION['user_id'])) {
+        header('Location: login.php');
+        exit;
+    }
+
+    $product_id = (int)$_POST['product_id'];
+    $quantity = isset($_POST['quantity']) ? (int)$_POST['quantity'] : 1;
+
+    // Находим товар в базе
+    $stmt = $pdo->prepare("SELECT * FROM products WHERE id = ?");
+    $stmt->execute([$product_id]);
+    $product = $stmt->fetch();
+
+    if ($product && $quantity > 0) {
+        // Проверяем, есть ли товар в наличии
+        $available_quantity = $product['quantity'];
+        $actual_quantity = min($quantity, $available_quantity); // Не больше чем есть в наличии
+
+        if ($actual_quantity > 0) {
+            // Уменьшаем количество товара в базе только если он есть в наличии
+            $stmt = $pdo->prepare("UPDATE products SET quantity = quantity - ? WHERE id = ?");
+            $stmt->execute([$actual_quantity, $product_id]);
+
+            // Добавляем в корзину (в сессию)
+            if (isset($_SESSION['cart'][$product_id])) {
+                $_SESSION['cart'][$product_id]['quantity'] += $actual_quantity;
+            } else {
+                $_SESSION['cart'][$product_id] = [
+                    'id' => $product['id'],
+                    'name' => $product['name'],
+                    'price' => $product['price'],
+                    'image' => $product['image'],
+                    'quantity' => $actual_quantity
+                ];
+            }
+
+            // Сохраняем в базу данных
+            if (isset($_SESSION['cart'][$product_id])) {
+                $stmt = $pdo->prepare("SELECT * FROM cart WHERE user_id = ? AND product_id = ?");
+                $stmt->execute([$_SESSION['user_id'], $product_id]);
+                $existing_cart_item = $stmt->fetch();
+
+                if ($existing_cart_item) {
+                    $stmt = $pdo->prepare("UPDATE cart SET quantity = quantity + ? WHERE user_id = ? AND product_id = ?");
+                    $stmt->execute([$actual_quantity, $_SESSION['user_id'], $product_id]);
+                } else {
+                    $stmt = $pdo->prepare("INSERT INTO cart (user_id, product_id, quantity) VALUES (?, ?, ?)");
+                    $stmt->execute([$_SESSION['user_id'], $product_id, $actual_quantity]);
+                }
+            }
+
+            // Редирект в зависимости от кнопки
+            if (isset($_POST['action']) && $_POST['action'] == 'buy_now') {
+                header('Location: order.php');
+                exit;
+            } else {
+                $message = "Товар добавлен в корзину!";
+                header('Location: index.php?added=1&message=' . urlencode($message));
+                exit;
+            }
+        } else {
+            $message = "Товара нет в наличии!";
+            header('Location: index.php?added=1&message=' . urlencode($message));
+            exit;
+        }
+    } else {
+        $error = "Ошибка добавления товара!";
+    }
+}
+
+// Обработка добавления в отложенные
+if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['add_to_wishlist'])) {
+    if (!isset($_SESSION['user_id'])) {
+        header('Location: login.php');
+        exit;
+    }
+
+    $product_id = (int)$_POST['product_id'];
+    
+    // Находим товар в базе
+    $stmt = $pdo->prepare("SELECT * FROM products WHERE id = ?");
+    $stmt->execute([$product_id]);
+    $product = $stmt->fetch();
+
+    if ($product) {
+        // Проверяем, нет ли уже в отложенных
+        $stmt = $pdo->prepare("SELECT * FROM wishlist WHERE user_id = ? AND product_id = ?");
+        $stmt->execute([$_SESSION['user_id'], $product_id]);
+        
+        if (!$stmt->fetch()) {
+            // Добавляем в отложенные (в сессию)
+            $_SESSION['wishlist'][$product_id] = [
+                'id' => $product['id'],
+                'name' => $product['name'],
+                'price' => $product['price'],
+                'image' => $product['image'],
+                'stock' => $product['quantity']
+            ];
+
+            // Сохраняем в базу данных
+            $stmt = $pdo->prepare("INSERT INTO wishlist (user_id, product_id) VALUES (?, ?)");
+            $stmt->execute([$_SESSION['user_id'], $product_id]);
+            
+            $message = "Товар добавлен в отложенные!";
+        } else {
+            $message = "Товар уже в отложенных!";
+        }
+        
+        header('Location: index.php?added=1&message=' . urlencode($message));
+        exit;
+    }
+}
+?>
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Магазин - Тёмная тема</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 25px 0;
+        }
+
+        .product-card {
+            background: linear-gradient(145deg, #1e293b, #334155);
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            border: 1px solid #475569;
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
+            border-color: #60a5fa;
+        }
+
+        .product-image-container {
+            width: 100%;
+            height: 220px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            overflow: hidden;
+            background: #0f172a;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .product-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .no-image {
+            color: #64748b;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        .product-info {
+            flex-grow: 1;
+            margin-bottom: 20px;
+        }
+
+        .product-title {
+            font-size: 1.3em;
+            font-weight: bold;
+            margin-bottom: 12px;
+            color: #f8fafc;
+            line-height: 1.4;
+        }
+
+        .product-description {
+            color: #94a3b8;
+            margin-bottom: 15px;
+            font-size: 0.95em;
+            line-height: 1.5;
+        }
+
+        .product-price {
+            font-size: 1.4em;
+            font-weight: bold;
+            color: #60a5fa;
+            margin-bottom: 8px;
+        }
+
+        .product-stock {
+            font-size: 0.9em;
+            margin-bottom: 15px;
+            padding: 6px 12px;
+            border-radius: 20px;
+            display: inline-block;
+            font-weight: 600;
+        }
+
+        .in-stock {
+            background: #065f46;
+            color: #6ee7b7;
+            border: 1px solid #10b981;
+        }
+
+        .out-of-stock {
+            background: #7f1d1d;
+            color: #fca5a5;
+            border: 1px solid #ef4444;
+        }
+
+        .quantity-selector {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+
+        .quantity-input {
+            width: 80px;
+            padding: 10px;
+            text-align: center;
+            border: 1px solid #475569;
+            border-radius: 6px;
+            background: #0f172a;
+            color: #f1f5f9;
+            font-weight: 600;
+        }
+
+        .product-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: auto;
+        }
+
+        .action-row {
+            display: flex;
+            gap: 10px;
+        }
+
+        .action-row form {
+            flex: 1;
+            margin: 0;
+            padding: 0;
+            background: none;
+            box-shadow: none;
+            border: none;
+        }
+
+        .btn-buy {
+            background: linear-gradient(135deg, #059669, #10b981);
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.95em;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .btn-buy:hover {
+            background: linear-gradient(135deg, #047857, #059669);
+            transform: translateY(-2px);
+        }
+
+        .btn-cart {
+            background: linear-gradient(135deg, #2563eb, #3b82f6);
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.95em;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .btn-cart:hover {
+            background: linear-gradient(135deg, #1d4ed8, #2563eb);
+            transform: translateY(-2px);
+        }
+
+        .btn-wishlist {
+            background: linear-gradient(135deg, #7c3aed, #8b5cf6);
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.95em;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .btn-wishlist:hover {
+            background: linear-gradient(135deg, #6d28d9, #7c3aed);
+            transform: translateY(-2px);
+        }
+
+        .in-wishlist {
+            background: linear-gradient(135deg, #dc2626, #ef4444);
+        }
+
+        .in-wishlist:hover {
+            background: linear-gradient(135deg, #b91c1c, #dc2626);
+        }
+
+        .wishlist-notice {
+            background: #7c3aed;
+            color: white;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 0.85em;
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .btn-disabled {
+            background: #475569;
+            color: #94a3b8;
+            border: none;
+            padding: 12px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.95em;
+            width: 100%;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <h1 style="color: #60a5fa; font-size: 1.8em; font-weight: bold;">TechStore</h1>
+                <div class="nav-links">
+                    <?php if (isset($_SESSION['user_id'])): ?>
+                        <span>Привет, <?= htmlspecialchars($_SESSION['username']) ?>!</span>
+                        <a href="cart.php">
+                            Корзина
+                            <?php if (!empty($_SESSION['cart'])): ?>
+                                <span class="cart-count"><?= array_sum(array_column($_SESSION['cart'], 'quantity')) ?></span>
+                            <?php endif; ?>
+                        </a>
+                        <a href="wishlist.php">
+                            Отложенные
+                            <?php if (!empty($_SESSION['wishlist'])): ?>
+                                <span class="cart-count"><?= count($_SESSION['wishlist']) ?></span>
+                            <?php endif; ?>
+                        </a>
+                        <a href="logout.php" class="btn-warning">Выйти</a>
+                        <?php if ($_SESSION['role'] == 'admin'): ?>
+                            <a href="admin.php" class="btn-success">Админка</a>
+                        <?php endif; ?>
+                    <?php else: ?>
+                        <a href="login.php" class="btn">Войти</a>
+                        <a href="register.php" class="btn-success">Регистрация</a>
+                    <?php endif; ?>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <?php if (isset($_GET['banned'])): ?>
+            <div class="error-message">
+                Ваш аккаунт был заблокирован администратором!
+            </div>
+        <?php endif; ?>
+
+        <?php if (isset($_GET['added'])): ?>
+            <div class="success-message">
+                <?= isset($_GET['message']) ? htmlspecialchars($_GET['message']) : 'Товар добавлен в корзину!' ?>
+            </div>
+        <?php endif; ?>
+
+        <?php if (isset($error)): ?>
+            <div class="error-message">
+                <?= $error ?>
+            </div>
+        <?php endif; ?>
+
+        <div style="text-align: center; margin: 30px 0;">
+            <h2 style="color: #f8fafc; font-size: 2.2em; margin-bottom: 10px;">Наши товары</h2>
+            <p style="color: #94a3b8; font-size: 1.1em;">Откройте для себя лучшие предложения</p>
+        </div>
+
+        <?php if (empty($products)): ?>
+            <div class="empty-state">
+                <h3>Каталог товаров пуст</h3>
+                <p>Администратор еще не добавил товары в магазин</p>
+                <?php if (isset($_SESSION['user_id']) && $_SESSION['role'] == 'admin'): ?>
+                    <a href="admin.php" class="btn" style="margin-top: 20px;">Добавить товары</a>
+                <?php endif; ?>
+            </div>
+        <?php else: ?>
+            <div class="products">
+                <?php foreach ($products as $product): ?>
+                    <?php 
+                    $is_in_stock = $product['quantity'] > 0;
+                    $in_wishlist = isset($_SESSION['wishlist'][$product['id']]);
+                    ?>
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <?php if (!empty($product['image'])): ?>
+                                <img src="<?= $product['image'] ?>" alt="<?= htmlspecialchars($product['name']) ?>" class="product-image" data-original-src="<?= $product['image'] ?>">
+                            <?php else: ?>
+                                <div class="no-image">
+                                    Нет изображения
+                                </div>
+                            <?php endif; ?>
+                        </div>
+
+                        <div class="product-info">
+                            <div class="product-title"><?= htmlspecialchars($product['name']) ?></div>
+                            <div class="product-description"><?= htmlspecialchars($product['description']) ?></div>
+                            <div class="product-price"><?= number_format($product['price'], 0, ',', ' ') ?> руб.</div>
+                            <div class="product-stock <?= $is_in_stock ? 'in-stock' : 'out-of-stock' ?>">
+                                <?= $is_in_stock ? "В наличии: {$product['quantity']} шт." : "Нет в наличии" ?>
+                            </div>
+                        </div>
+
+                        <?php if (isset($_SESSION['user_id']) && $_SESSION['role'] == 'user'): ?>
+                            <?php if ($is_in_stock): ?>
+                                <div class="quantity-selector">
+                                    <label style="color: #cbd5e1;">Количество:</label>
+                                    <input type="number"
+                                           class="quantity-input"
+                                           value="1"
+                                           min="1"
+                                           max="<?= $product['quantity'] ?>"
+                                           id="quantity_<?= $product['id'] ?>">
+                                </div>
+                            <?php endif; ?>
+
+                            <div class="product-actions">
+                                <?php if ($is_in_stock): ?>
+                                    <div class="action-row">
+                                        <form method="post">
+                                            <input type="hidden" name="product_id" value="<?= $product['id'] ?>">
+                                            <input type="hidden" name="action" value="buy_now">
+                                            <input type="hidden" name="quantity" value="1" id="buy_quantity_<?= $product['id'] ?>">
+                                            <button type="submit" class="btn-buy" onclick="document.getElementById('buy_quantity_<?= $product['id'] ?>').value = document.getElementById('quantity_<?= $product['id'] ?>').value">
+                                                Купить сейчас
+                                            </button>
+                                        </form>
+                                        <form method="post">
+                                            <input type="hidden" name="product_id" value="<?= $product['id'] ?>">
+                                            <input type="hidden" name="quantity" value="1" id="cart_quantity_<?= $product['id'] ?>">
+                                            <button type="submit" class="btn-cart" onclick="document.getElementById('cart_quantity_<?= $product['id'] ?>').value = document.getElementById('quantity_<?= $product['id'] ?>').value">
+                                                В корзину
+                                            </button>
+                                        </form>
+                                    </div>
+                                <?php else: ?>
+                                    <button class="btn-disabled" disabled>
+                                        Ожидается
+                                    </button>
+                                <?php endif; ?>
+                                
+                                <form method="post">
+                                    <input type="hidden" name="product_id" value="<?= $product['id'] ?>">
+                                    <input type="hidden" name="add_to_wishlist" value="1">
+                                    <button type="submit" class="btn-wishlist <?= $in_wishlist ? 'in-wishlist' : '' ?>">
+                                        <?= $in_wishlist ? 'В отложенных' : 'В отложенные' ?>
+                                    </button>
+                                </form>
+                            </div>
+
+                            <?php if (!$is_in_stock): ?>
+                                <div class="wishlist-notice">
+                                    Мы уведомим вас о поступлении
+                                </div>
+                            <?php endif; ?>
+                        <?php elseif (!isset($_SESSION['user_id'])): ?>
+                            <div style="text-align: center; margin-top: 20px;">
+                                <a href="login.php" class="btn" style="width: 100%;">
+                                    Войдите для покупок
+                                </a>
+                            </div>
+                        <?php endif; ?>
+                    </div>
+                <?php endforeach; ?>
+            </div>
+        <?php endif; ?>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const quantityInputs = document.querySelectorAll('.quantity-input');
+
+            quantityInputs.forEach(input => {
+                input.addEventListener('change', function() {
+                    const max = parseInt(this.getAttribute('max'));
+                    const value = parseInt(this.value);
+
+                    if (value < 1) {
+                        this.value = 1;
+                    } else if (value > max) {
+                        this.value = max;
+                        alert('Максимальное количество: ' + max);
+                    }
+                });
+
+                input.addEventListener('keypress', function(e) {
+                    if (e.key === 'Enter') {
+                        this.blur();
+                    }
+                });
+            });
+
+            // Автоматическое переключение на WebP если браузер поддерживает
+            const images = document.querySelectorAll('img[data-original-src]');
+            images.forEach(img => {
+                const src = img.getAttribute('data-original-src');
+                if (src && !src.endsWith('.webp') && !src.startsWith('http')) {
+                    const webpSrc = src.replace(/\.[^/.]+$/, "") + '.webp';
+                    
+                    // Проверяем поддержку WebP
+                    const testWebP = function(callback) {
+                        const webP = new Image();
+                        webP.onload = webP.onerror = function () {
+                            callback(webP.height === 2);
+                        };
+                        webP.src = 'data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACyAgCdASoCAAIALmk0mk0iIiIiIgBoSygABc6WWgAA/veff/0PP8bA//LwYAAA';
+                    };
+                    
+                    testWebP(function(support) {
+                        if (support) {
+                            // Проверяем существует ли WebP файл
+                            fetch(webpSrc, { method: 'HEAD' })
+                                .then(response => {
+                                    if (response.ok) {
+                                        img.src = webpSrc;
+                                    }
+                                })
+                                .catch(() => {});
+                        }
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
+/home/avcd58/code/site/launch.txt
+/home/avcd58/code/site/login.php
+
+<?php
+require_once 'config.php';
+
+$error = '';
+
+if ($_SERVER['REQUEST_METHOD'] == 'POST') {
+    $username = trim($_POST['username']);
+    $password = trim($_POST['password']);
+
+    $stmt = $pdo->prepare("SELECT * FROM users WHERE username = ? AND password = ?");
+    $stmt->execute([$username, $password]);
+    $user = $stmt->fetch();
+
+    if ($user) {
+        // Проверяем, не забанен ли пользователь
+        if ($user['banned']) {
+            $error = "Ваш аккаунт заблокирован! Обратитесь к администратору.";
+        } else {
+            $_SESSION['user_id'] = $user['id'];
+            $_SESSION['username'] = $user['username'];
+            $_SESSION['role'] = $user['role'];
+            header('Location: index.php');
+            exit;
+        }
+    } else {
+        $error = "Неверное имя пользователя или пароль";
+    }
+}
+?>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Вход</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="container">
+<nav>
+<h1>Магазин</h1>
+<div class="nav-links">
+<a href="index.php">На главную</a>
+<a href="register.php">Регистрация</a>
+</div>
+</nav>
+</div>
+</header>
+
+<div class="container">
+<div style="max-width: 400px; margin: 50px auto;">
+<h2>Вход</h2>
+<?php if ($error): ?>
+<div style="color: red; background: #ffeaea; padding: 10px; border-radius: 5px; margin: 10px 0;">
+<?= $error ?>
+</div>
+<?php endif; ?>
+
+<form method="post">
+<input type="text" name="username" placeholder="Имя пользователя" required value="<?= isset($_POST['username']) ? htmlspecialchars($_POST['username']) : '' ?>">
+<input type="password" name="password" placeholder="Пароль" required>
+<button type="submit" class="btn" style="width: 100%;">Войти</button>
+</form>
+
+<p style="text-align: center; margin-top: 20px;">
+Нет аккаунта? <a href="register.php">Зарегистрироваться</a>
+</p>
+
+<div style="background: #f8f9fa; padding: 15px; border-radius: 5px; margin-top: 20px;">
+<strong>Тестовый аккаунт администратора:</strong><br>
+Логин: admin<br>
+Пароль: admin123
+</div>
+</div>
+</div>
+</body>
+</html>
+
+/home/avcd58/code/site/logout.php
+
+<?php
+require_once 'config.php';
+
+// При выходе НЕ очищаем корзину в БД, только сессию
+session_destroy();
+header('Location: index.php');
+exit;
+?>
+
+/home/avcd58/code/site/magazin.sqlite
+/home/avcd58/code/site/order.php
+
+<?php
+require_once 'config.php';
+
+if (!isset($_SESSION['user_id'])) {
+    header('Location: login.php');
+    exit;
+}
+
+$cart_items = $_SESSION['cart'] ?? [];
+
+// Проверяем, есть ли товары для заказа
+$has_available_products = false;
+foreach ($cart_items as $item) {
+    if ($item['quantity'] > 0) {
+        $has_available_products = true;
+        break;
+    }
+}
+
+if (!$has_available_products) {
+    header('Location: cart.php');
+    exit;
+}
+
+// Очищаем корзину в базе данных
+$stmt = $pdo->prepare("DELETE FROM cart WHERE user_id = ?");
+$stmt->execute([$_SESSION['user_id']]);
+
+// Очищаем корзину в сессии
+$_SESSION['cart'] = [];
+?>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Заказ оформлен</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .success-container {
+            text-align: center;
+            background: #1e293b;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+            margin: 50px auto;
+            max-width: 600px;
+            border: 1px solid #475569;
+        }
+        .success-icon {
+            font-size: 4em;
+            color: #10b981;
+            margin-bottom: 20px;
+        }
+        .order-items {
+            background: #334155;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            text-align: left;
+        }
+        .order-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid #475569;
+        }
+        .order-item:last-child {
+            border-bottom: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <h1 style="color: #60a5fa; font-size: 1.8em; font-weight: bold;">TechStore</h1>
+                <div class="nav-links">
+                    <a href="index.php">На главную</a>
+                    <?php if (isset($_SESSION['user_id'])): ?>
+                        <a href="logout.php">Выйти</a>
+                    <?php endif; ?>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="success-container">
+            <div class="success-icon">✓</div>
+            <h2 style="color: #f8fafc;">Заказ оформлен успешно!</h2>
+            <p style="color: #cbd5e1;">Спасибо за ваш заказ! Товары будут отправлены в ближайшее время.</p>
+            <p style="color: #cbd5e1;">Корзина очищена.</p>
+
+            <div class="order-items">
+                <h3 style="color: #f8fafc; margin-bottom: 15px;">Состав заказа:</h3>
+                <?php 
+                $total = 0;
+                foreach ($cart_items as $item): 
+                    if ($item['quantity'] > 0):
+                        $item_total = $item['price'] * $item['quantity'];
+                        $total += $item_total;
+                ?>
+                    <div class="order-item">
+                        <span style="color: #f8fafc;"><?= htmlspecialchars($item['name']) ?> - <?= $item['quantity'] ?> шт.</span>
+                        <span style="color: #60a5fa; font-weight: bold;"><?= number_format($item_total, 0, ',', ' ') ?> руб.</span>
+                    </div>
+                <?php 
+                    endif;
+                endforeach; 
+                ?>
+                <div class="order-item" style="border-top: 2px solid #475569; margin-top: 10px; padding-top: 10px;">
+                    <span style="color: #f8fafc; font-weight: bold;">Итого:</span>
+                    <span style="color: #10b981; font-weight: bold; font-size: 1.2em;"><?= number_format($total, 0, ',', ' ') ?> руб.</span>
+                </div>
+            </div>
+
+            <a href="index.php" class="btn" style="background: #2563eb; padding: 12px 30px;">Вернуться к покупкам</a>
+        </div>
+    </div>
+</body>
+</html>
+
+/home/avcd58/code/site/register.php
+
+<?php
+require_once 'config.php';
+
+$error = '';
+$success = '';
+
+if ($_SERVER['REQUEST_METHOD'] == 'POST') {
+    $username = trim($_POST['username']);
+    $password = trim($_POST['password']);
+
+    if (empty($username) || empty($password)) {
+        $error = "Заполните все поля";
+    } else {
+        try {
+            // Проверяем, нет ли уже такого пользователя
+            $stmt = $pdo->prepare("SELECT id FROM users WHERE username = ?");
+            $stmt->execute([$username]);
+
+            if ($stmt->fetchColumn() > 0) {
+                $error = "Пользователь с таким именем уже существует";
+            } else {
+                // Создаем пользователя
+                $stmt = $pdo->prepare("INSERT INTO users (username, password) VALUES (?, ?)");
+                if ($stmt->execute([$username, $password])) {
+                    $success = "Регистрация успешна! Теперь вы можете войти.";
+                } else {
+                    $error = "Ошибка при регистрации";
+                }
+            }
+        } catch (PDOException $e) {
+            if (strpos($e->getMessage(), 'UNIQUE constraint failed') !== false) {
+                $error = "Пользователь с таким именем уже существует";
+            } else {
+                $error = "Ошибка базы данных: " . $e->getMessage();
+            }
+        }
+    }
+}
+?>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Регистрация</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="container">
+<nav>
+<h1>Магазин</h1>
+<div class="nav-links">
+<a href="index.php">На главную</a>
+<a href="login.php">Войти</a>
+</div>
+</nav>
+</div>
+</header>
+
+<div class="container">
+<div style="max-width: 400px; margin: 50px auto;">
+<h2>Регистрация</h2>
+
+<?php if ($error): ?>
+<div style="color: red; background: #ffeaea; padding: 10px; border-radius: 5px; margin: 10px 0;">
+<?= $error ?>
+</div>
+<?php endif; ?>
+
+<?php if ($success): ?>
+<div style="color: green; background: #e8f5e8; padding: 10px; border-radius: 5px; margin: 10px 0;">
+<?= $success ?>
+<br><a href="login.php" class="btn" style="display: inline-block; margin-top: 10px;">Войти</a>
+</div>
+<?php else: ?>
+<form method="post">
+<input type="text" name="username" placeholder="Имя пользователя" required value="<?= isset($_POST['username']) ? htmlspecialchars($_POST['username']) : '' ?>">
+<input type="password" name="password" placeholder="Пароль" required>
+<button type="submit" class="btn" style="width: 100%;">Зарегистрироваться</button>
+</form>
+<?php endif; ?>
+
+<p style="text-align: center; margin-top: 20px;">
+Уже есть аккаунт? <a href="login.php">Войти</a>
+</p>
+</div>
+</div>
+</body>
+</html>
+
+/home/avcd58/code/site/remove_from_cart.php
+
+<?php
+require_once 'config.php';
+
+if (!isset($_SESSION['user_id'])) {
+    header('Location: login.php');
+    exit;
+}
+
+if (isset($_GET['product_id'])) {
+    $product_id = (int)$_GET['product_id'];
+    
+    if (isset($_SESSION['cart'][$product_id])) {
+        // Возвращаем товар на склад
+        $quantity = $_SESSION['cart'][$product_id]['quantity'];
+        $stmt = $pdo->prepare("UPDATE products SET quantity = quantity + ? WHERE id = ?");
+        $stmt->execute([$quantity, $product_id]);
+        
+        // Удаляем из корзины в сессии
+        unset($_SESSION['cart'][$product_id]);
+        
+        // Удаляем из базы данных
+        $stmt = $pdo->prepare("DELETE FROM cart WHERE user_id = ? AND product_id = ?");
+        $stmt->execute([$_SESSION['user_id'], $product_id]);
+    }
+}
+
+header('Location: cart.php');
+exit;
+?>
+
+/home/avcd58/code/site/style.css
+/home/avcd58/code/site/img/king.webp
+/home/avcd58/code/site/img/diskriminant.webp
+/home/avcd58/code/site/img/penza.webp
+/home/avcd58/code/site/wishlist.php
+
+<?php
+require_once 'config.php';
+
+if (!isset($_SESSION['user_id'])) {
+    header('Location: login.php');
+    exit;
+}
+
+// Обработка удаления из отложенных
+if (isset($_GET['remove_id'])) {
+    $remove_id = (int)$_GET['remove_id'];
+    
+    if (isset($_SESSION['wishlist'][$remove_id])) {
+        // Удаляем из сессии
+        unset($_SESSION['wishlist'][$remove_id]);
+        
+        // Удаляем из базы данных
+        $stmt = $pdo->prepare("DELETE FROM wishlist WHERE user_id = ? AND product_id = ?");
+        $stmt->execute([$_SESSION['user_id'], $remove_id]);
+        
+        $message = "Товар удален из отложенных!";
+        header('Location: wishlist.php?message=' . urlencode($message));
+        exit;
+    }
+}
+
+// Обработка перемещения в корзину
+if (isset($_GET['move_to_cart'])) {
+    $product_id = (int)$_GET['move_to_cart'];
+    
+    if (isset($_SESSION['wishlist'][$product_id])) {
+        $product = $_SESSION['wishlist'][$product_id];
+        
+        // Проверяем наличие товара
+        $stmt = $pdo->prepare("SELECT quantity FROM products WHERE id = ?");
+        $stmt->execute([$product_id]);
+        $product_info = $stmt->fetch();
+        
+        $quantity = 1;
+        if ($product_info && $product_info['quantity'] > 0) {
+            $quantity = min(1, $product_info['quantity']);
+            
+            // Добавляем в корзину
+            if (isset($_SESSION['cart'][$product_id])) {
+                $_SESSION['cart'][$product_id]['quantity'] += $quantity;
+            } else {
+                $_SESSION['cart'][$product_id] = [
+                    'id' => $product_id,
+                    'name' => $product['name'],
+                    'price' => $product['price'],
+                    'image' => $product['image'],
+                    'quantity' => $quantity
+                ];
+            }
+            
+            // Обновляем базу данных корзины
+            $stmt = $pdo->prepare("SELECT * FROM cart WHERE user_id = ? AND product_id = ?");
+            $stmt->execute([$_SESSION['user_id'], $product_id]);
+            
+            if ($stmt->fetch()) {
+                $stmt = $pdo->prepare("UPDATE cart SET quantity = quantity + ? WHERE user_id = ? AND product_id = ?");
+                $stmt->execute([$quantity, $_SESSION['user_id'], $product_id]);
+            } else {
+                $stmt = $pdo->prepare("INSERT INTO cart (user_id, product_id, quantity) VALUES (?, ?, ?)");
+                $stmt->execute([$_SESSION['user_id'], $product_id, $quantity]);
+            }
+            
+            // Уменьшаем количество на складе
+            $stmt = $pdo->prepare("UPDATE products SET quantity = quantity - ? WHERE id = ?");
+            $stmt->execute([$quantity, $product_id]);
+            
+            // Удаляем из отложенных
+            unset($_SESSION['wishlist'][$product_id]);
+            $stmt = $pdo->prepare("DELETE FROM wishlist WHERE user_id = ? AND product_id = ?");
+            $stmt->execute([$_SESSION['user_id'], $product_id]);
+            
+            $message = "Товар перемещен в корзину!";
+        } else {
+            $message = "Товар недоступен для добавления в корзину";
+        }
+            
+        header('Location: wishlist.php?message=' . urlencode($message));
+        exit;
+    }
+}
+
+$wishlist_items = $_SESSION['wishlist'] ?? [];
+?>
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отложенные товары - TechStore</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .wishlist-container {
+            background: linear-gradient(145deg, #1e293b, #334155);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+            border: 1px solid #475569;
+        }
+
+        .wishlist-item {
+            display: flex;
+            align-items: center;
+            padding: 20px 0;
+            border-bottom: 1px solid #475569;
+            transition: all 0.3s ease;
+        }
+
+        .wishlist-item:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            padding: 20px;
+            margin: 0 -10px;
+        }
+
+        .wishlist-item.unavailable {
+            opacity: 0.7;
+            background: rgba(239, 68, 68, 0.1);
+        }
+
+        .wishlist-item-image {
+            width: 90px;
+            height: 90px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-right: 20px;
+            border: 2px solid #475569;
+        }
+
+        .wishlist-item-info {
+            flex-grow: 1;
+        }
+
+        .wishlist-item-name {
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #f8fafc;
+            font-size: 1.1em;
+        }
+
+        .wishlist-item-price {
+            color: #60a5fa;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .wishlist-item-status {
+            padding: 4px 8px;
+            border-radius: 12px;
+            font-size: 0.8em;
+            font-weight: 600;
+            margin-left: 10px;
+        }
+
+        .status-available {
+            background: #065f46;
+            color: #6ee7b7;
+        }
+
+        .status-unavailable {
+            background: #7f1d1d;
+            color: #fca5a5;
+        }
+
+        .wishlist-actions {
+            display: flex;
+            gap: 10px;
+            margin-left: 15px;
+        }
+
+        .remove-btn {
+            background: #dc2626;
+            color: white;
+            border: none;
+            padding: 10px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .remove-btn:hover {
+            background: #b91c1c;
+            transform: translateY(-2px);
+        }
+
+        .move-to-cart-btn {
+            background: #059669;
+            color: white;
+            border: none;
+            padding: 10px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .move-to-cart-btn:hover {
+            background: #047857;
+            transform: translateY(-2px);
+        }
+
+        .move-to-cart-btn:disabled {
+            background: #475569;
+            cursor: not-allowed;
+            transform: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <h1 style="color: #60a5fa; font-size: 1.8em; font-weight: bold;">TechStore</h1>
+                <div class="nav-links">
+                    <a href="index.php">Назад к товарам</a>
+                    <a href="cart.php">
+                        Корзина
+                        <?php if (!empty($_SESSION['cart'])): ?>
+                            <span class="cart-count"><?= array_sum(array_column($_SESSION['cart'], 'quantity')) ?></span>
+                        <?php endif; ?>
+                    </a>
+                    <a href="logout.php" class="btn-warning">Выйти</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="wishlist-container">
+            <?php if (isset($_GET['message'])): ?>
+                <div class="success-message">
+                    <?= htmlspecialchars($_GET['message']) ?>
+                </div>
+            <?php endif; ?>
+
+            <?php if (empty($wishlist_items)): ?>
+                <div class="empty-state">
+                    <h3>Отложенные товары пусты</h3>
+                    <p>Добавьте товары в отложенные из каталога</p>
+                    <a href="index.php" class="btn" style="margin-top: 20px;">Перейти к покупкам</a>
+                </div>
+            <?php else: ?>
+                <h2 style="color: #f8fafc; margin-bottom: 25px; text-align: center; font-size: 1.8em;">Ваши отложенные товары</h2>
+
+                <div id="wishlist-items">
+                    <?php foreach ($wishlist_items as $product_id => $item): ?>
+                        <?php
+                        $is_available = $item['stock'] > 0;
+                        ?>
+                        <div class="wishlist-item <?= !$is_available ? 'unavailable' : '' ?>" id="wishlist-item-<?= $product_id ?>">
+                            <?php if (!empty($item['image'])): ?>
+                                <img src="<?= $item['image'] ?>" alt="<?= htmlspecialchars($item['name']) ?>" class="wishlist-item-image" data-original-src="<?= $item['image'] ?>">
+                            <?php else: ?>
+                                <div class="wishlist-item-image" style="background: #0f172a; display: flex; align-items: center; justify-content: center; color: #64748b; font-size: 12px; border: 2px dashed #475569;">
+                                    Нет фото
+                                </div>
+                            <?php endif; ?>
+
+                            <div class="wishlist-item-info">
+                                <div class="wishlist-item-name">
+                                    <?= htmlspecialchars($item['name']) ?>
+                                    <span class="wishlist-item-status <?= $is_available ? 'status-available' : 'status-unavailable' ?>">
+                                        <?= $is_available ? 'В наличии' : 'Нет в наличии' ?>
+                                    </span>
+                                </div>
+                                <div class="wishlist-item-price">
+                                    <?= number_format($item['price'], 0, ',', ' ') ?> руб.
+                                </div>
+                            </div>
+
+                            <div class="wishlist-actions">
+                                <?php if ($is_available): ?>
+                                    <a href="?move_to_cart=<?= $product_id ?>" class="move-to-cart-btn">
+                                        В корзину
+                                    </a>
+                                <?php endif; ?>
+                                <a href="?remove_id=<?= $product_id ?>" class="remove-btn" onclick="return confirm('Удалить из отложенных?')">
+                                    Удалить
+                                </a>
+                            </div>
+                        </div>
+                    <?php endforeach; ?>
+                </div>
+
+                <div style="text-align: center; margin-top: 30px;">
+                    <a href="index.php" class="btn">Продолжить покупки</a>
+                </div>
+            <?php endif; ?>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Автоматическое переключение на WebP если браузер поддерживает
+            const images = document.querySelectorAll('img[data-original-src]');
+            images.forEach(img => {
+                const src = img.getAttribute('data-original-src');
+                if (src && !src.endsWith('.webp') && !src.startsWith('http')) {
+                    const webpSrc = src.replace(/\.[^/.]+$/, "") + '.webp';
+                    
+                    // Проверяем поддержку WebP
+                    const testWebP = function(callback) {
+                        const webP = new Image();
+                        webP.onload = webP.onerror = function () {
+                            callback(webP.height === 2);
+                        };
+                        webP.src = 'data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACyAgCdASoCAAIALmk0mk0iIiIiIgBoSygABc6WWgAA/veff/0PP8bA//LwYAAA';
+                    };
+                    
+                    testWebP(function(support) {
+                        if (support) {
+                            // Проверяем существует ли WebP файл
+                            fetch(webpSrc, { method: 'HEAD' })
+                                .then(response => {
+                                    if (response.ok) {
+                                        img.src = webpSrc;
+                                    }
+                                })
+                                .catch(() => {});
+                        }
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
+/home/avcd58/code/site/convert_images.php
+
+<?php
+require_once 'config.php';
+
+echo "Конвертация изображений в WebP...<br>";
+
+// Конвертируем изображения из папки img
+if (is_dir('img')) {
+    $files = scandir('img');
+    foreach ($files as $file) {
+        if ($file !== '.' && $file !== '..' && !is_dir('img/' . $file)) {
+            $file_path = 'img/' . $file;
+            $webp_path = convertToWebP($file_path);
+            if ($webp_path) {
+                echo "Конвертировано: $file_path -> $webp_path<br>";
+            } else {
+                echo "Ошибка конвертации: $file_path<br>";
+            }
+        }
+    }
+} else {
+    echo "Папка img не найдена<br>";
+}
+
+// Конвертируем изображения из папки uploads
+if (is_dir('uploads')) {
+    $files = scandir('uploads');
+    foreach ($files as $file) {
+        if ($file !== '.' && $file !== '..' && !is_dir('uploads/' . $file)) {
+            $file_path = 'uploads/' . $file;
+            $webp_path = convertToWebP($file_path);
+            if ($webp_path) {
+                echo "Конвертировано: $file_path -> $webp_path<br>";
+            } else {
+                echo "Ошибка конвертации: $file_path<br>";
+            }
+        }
+    }
+} else {
+    echo "Папка uploads не найдена<br>";
+}
+
+echo "Конвертация завершена!";
+?>
+
